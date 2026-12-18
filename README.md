@@ -181,16 +181,17 @@ for this business scenario.
 Add your actual notebook-generated screenshots here.
 
 ### 1. Class Distribution
-![Class Distribution](images/class_distribution.png)
+[Class Distribution](https://github.com/arsalanmohd13482-blip/Risk_Alert_Classifier/blob/6b76c4480472287a5a860c485bc64be2c620cd5f/Class_distribution.png
+)
 
 ### 2. Confusion Matrix
-![Confusion Matrix](images/confusion_matrix.png)
+[Confusion Matrix](https://github.com/arsalanmohd13482-blip/Risk_Alert_Classifier/blob/6b76c4480472287a5a860c485bc64be2c620cd5f/Confusion_matrix_baseline.png)
 
 ### 3. Model Comparison
-![Model Comparison](images/model_comparison.png)
+[Model Comparison](https://github.com/arsalanmohd13482-blip/Risk_Alert_Classifier/blob/6b76c4480472287a5a860c485bc64be2c620cd5f/Decision_tree%20VS%20Random_Forest.png)
 
 ### 4. ROC Curve
-![ROC Curve](images/roc_curve.png)
+[ROC Curve](https://github.com/arsalanmohd13482-blip/Risk_Alert_Classifier/blob/6b76c4480472287a5a860c485bc64be2c620cd5f/Roc_curves.png)
 
 > Replace the image paths with your actual saved plots.
 
